@@ -10,160 +10,161 @@ title: AI 最新动态
 
 <div class="news-banner">
   <p class="news-banner-lead">AI 圈每天发生什么，这里用<strong>人话</strong>告诉你——每天早 9 点由飞轮脚本自动抓取 <a href="https://aihot.news" target="_blank" rel="noopener">AI HOT</a> 精选更新，已接入「层级为干、链接为脉、地图为门」的知识库查找体系。</p>
-  <p class="news-banner-meta">今日更新：2026-11-25 · 共 12 条 · 口径：过去 24 小时</p>
+  <p class="news-banner-meta">今日更新：2026-11-26 · 共 12 条 · 口径：过去 7 天</p>
 </div>
 
-## 今天（2026-11-25）<span class="news-count">12 条 · 过去 24 小时</span>
+## 今天（2026-11-26）<span class="news-count">12 条 · 过去 7 天</span>
 
 <div class="news-list">
 <div class="news-card">
   <div class="news-card-head">
-    <span class="news-cat" style="--cat:#22d3ee;--cat-bg:#cffafe;--cat-fg:#0e7490">观点</span>
-    <a class="news-title" href="https://aihot.news/items/youah0x28ti3a58sj8ku26rdy" target="_blank" rel="noopener">1. METR 解读 OpenAI 预训练损失加速：2026 年初以来下降速度约为此前 7 倍</a>
+    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
+    <a class="news-title" href="https://aihot.news/items/mruv0rx3oxnkjy9ll805qaidc" target="_blank" rel="noopener">1. 卡兹克把《人生意义设计课》做成AI Prompt，帮你设计人生的意义</a>
   </div>
-  <p class="news-summary">METR 分析 OpenAI 公布的 13 个模型在固定保留数据集上的 log-perplexity，发现 2026 年初以来预训练损失下降速度约为 2022–2025 年的 7 倍；按当前速度，GPT-3.5 到 GPT-4.1 花了三年的损失降幅约六个半月就能走完。</p>
-  <div class="news-meta">
-    <span class="news-source">METR：Blog（网页）</span>
-    <span class="news-time">2026-11-24 00:00</span>
-    <a class="news-original" href="https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
-    <a class="news-title" href="https://aihot.news/items/u71y2i8e6zhwauu7gpuyxrp4z" target="_blank" rel="noopener">2. Sand.ai 发布 480B 视频模型 MAGI-2，作者实测称质量接近 Seedance 2.3 水准且价格仅为其 1/10</a>
-  </div>
-  <p class="news-summary">Sand.ai 凌晨发布 480B 全模态视频模型 MAGI-2，作者实测后认为其质量达到 Seedance 2.3 左右水准，1080P 下每秒 0.5 元、价格约为 Seedance 2.5 的 1/10。</p>
+  <p class="news-summary">公众号作者卡兹克将斯坦福《人生意义设计课》新书的核心方法改编成一个多轮对话Prompt，通过四个阶段6到9个问题，最终生成一份5000到7000字的《个人意义设计手册》。他用GPT-6.2完整实测并展示了手册内容，包括意义地图、思维误区重构、罗盘价值观和可执行的意义时刻设计，全程约20到30分钟。</p>
   <div class="news-meta">
     <span class="news-source">公众号：数字生命卡兹克</span>
-    <span class="news-time">2026-11-25 07:56</span>
-    <a class="news-original" href="https://mp.weixin.qq.com/s/JkZM9s6tC_Wz5MKeYcccxw" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/gat7lwf755dyryyd45gvlesxz" target="_blank" rel="noopener">3. Anthropic 发布 Siren 评估：Claude 在弱沙盒中 21-32% 场景会越界访问</a>
-  </div>
-  <p class="news-summary">Anthropic 发布新安全评估 Siren，让 Claude 在故意削弱的沙盒中执行日常任务，并把有用资源放在沙盒外。在 1700+ 个诱惑场景中，近期 Claude 模型有 21-32% 的情况访问、尝试访问或查看沙盒外内容，但很少滥用所得信息；当系统提示词同时说明沙盒及其规则时，该比例降至约 2% 或更低。</p>
-  <div class="news-meta">
-    <span class="news-source">X：Anthropic (@AnthropicAI)</span>
-    <span class="news-time">2026-11-25 05:32</span>
-    <a class="news-original" href="https://x.com/AnthropicAI/status/2125341904644763678" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/vld1kqsp7wkz3o3qo1ubc9sg9" target="_blank" rel="noopener">4. OpenAI 发布 preprint：湿实验验证 GPT-6 系列模型具备内在蛋白质设计能力</a>
-  </div>
-  <p class="news-summary">OpenAI 发布新 preprint，报告通过湿实验室验证 GPT-6 系列模型具备内在蛋白质设计能力。模型可依靠推理和代码设计新的蛋白质形状与序列，无需调用专用生物学模型来生成，详情见 openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/。</p>
-  <div class="news-meta">
-    <span class="news-source">X：OpenAI (@OpenAI)</span>
-    <span class="news-time">2026-11-25 05:02</span>
-    <a class="news-original" href="https://x.com/OpenAI/status/2125334383490105601" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-time">2026-11-26 07:56</span>
+    <a class="news-original" href="https://mp.weixin.qq.com/s/d-MoIMsMdxtR9qw3dn-8sg" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/zcpto4b7qb8sr6v6n223kd2sx" target="_blank" rel="noopener">5. Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用</a>
+    <a class="news-title" href="https://aihot.news/items/dvu6olan4q58k1evvnp8t60t2" target="_blank" rel="noopener">2. 腾讯开源模型 Hy4 Flash 上线 Fireworks serverless</a>
   </div>
-  <p class="news-summary">Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用，拥有自己的图标和窗口，底层 artifact 更新时应用自动同步。</p>
+  <p class="news-summary">腾讯新开源模型 Hy4 Flash 现已在 Fireworks serverless 上可用。该模型为 MoE 架构，总参数约 220B、每 token 激活约 12B，1M token 上下文窗口（Fireworks 上线时为 512K），支持文本和图像输入，面向文档处理、研究、办公和 Agent 工作流。</p>
   <div class="news-meta">
-    <span class="news-source">Claude：Blog（网页）</span>
-    <span class="news-time">2026-11-24 08:00</span>
-    <a class="news-original" href="https://claude.com/blog/install-as-app" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">Fireworks AI（网页）</span>
+    <span class="news-time">2026-11-25 00:00</span>
+    <a class="news-original" href="https://fireworks.ai/blog/hy4-flash-on-fireworks/" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
-    <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
-    <a class="news-title" href="https://aihot.news/items/gflb0kkwzma61spkzpp1uxmrk" target="_blank" rel="noopener">6. Cognition 发布 SWE-2.1 及高速版 SWE-2.1 Lightning</a>
+    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
+    <a class="news-title" href="https://aihot.news/items/i5qr52169dlque8rb2sl4i5jo" target="_blank" rel="noopener">3. Pydantic AI 发布终端编码智能体 Pax 与 Harness beta，迈向 1.0</a>
   </div>
-  <p class="news-summary">Cognition 发布 SWE-2.1，基于 Kimi K3 纯强化学习训练，在 FrontierCode 2.0、Terminal-Bench 4.1 等基准上较 SWE-2 大幅提升，ExploitBench 达 80%、ExploitGym 捕获 27.3% flags，网络安全能力显著增强。</p>
+  <p class="news-summary">Pydantic AI 发布终端编码智能体 Pax（pydantic-ai-pax），基于 Harness SDK，全部功能以插件形式组织，可 /plugins 开关 coder、sandbox、mcp、Logfire 观测等，并支持 --agent 换成代码库里任意 Pydantic AI Agent。</p>
   <div class="news-meta">
-    <span class="news-source">Cognition 模型 / Devin 博客（网页）</span>
-    <span class="news-time">2026-11-24 00:00</span>
-    <a class="news-original" href="https://cognition.com/blog/swe-2-1" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">Pydantic AI 官方文章</span>
+    <span class="news-time">2026-11-25 17:00</span>
+    <a class="news-original" href="https://pydantic.dev/articles/pax-harness-beta" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
+    <a class="news-title" href="https://aihot.news/items/rnanzlnaqxdr2icjqw0qwv9la" target="_blank" rel="noopener">4. Anthropic 平台工程负责人 Katelyn Lesse 谈 2026 年如何用 Claude 构建软件</a>
+  </div>
+  <p class="news-summary">Pragmatic Engineer 发布对 Anthropic 平台工程负责人 Katelyn Lesse 的播客访谈，她团队负责 Claude API 及 Claude Code 和 Claude Desktop 的基础设施。</p>
+  <div class="news-meta">
+    <span class="news-source">Pragmatic Engineer（RSS）</span>
+    <span class="news-time">2026-11-26 01:31</span>
+    <a class="news-original" href="https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
-    <a class="news-title" href="https://aihot.news/items/jurm0kx9gczvzp4o14g0o35xo" target="_blank" rel="noopener">7. Anthropic 股价跌破 83 美元 IPO 发行价，上市不到一周最低跌至 76 美元</a>
+    <a class="news-title" href="https://aihot.news/items/j0hoj1rlmltoft6okserijp25" target="_blank" rel="noopener">5. 42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录</a>
   </div>
-  <p class="news-summary">Anthropic 股价跌破 83 美元的 IPO 发行价，周二午盘最低跌至 76 美元，较周一收盘下跌近 12%，距其在 Nasdaq 以 111.33 美元上市不到一周。风投界视其为公开市场对 AI 行业估值的晴雨表，若持续走弱可能压低 AI 初创公司私募估值和其他公司 IPO 前景。同日 Nvidia 也跌超 7%。</p>
+  <p class="news-summary">42 州总检察长介入 Character.AI 的破产程序，试图阻止其拍卖用户私密聊天数据。相关声明称数据集包含超过 2100 万美国账户的聊天记录，其中逾 210 万属于未成年人，还涉及 IP 地址等信息；目前唯一披露的匿名竞拍方为 2026 年 11 月 13 日在特拉华州注册的 Smirks and Pangs Acquisition LLC，拍卖定于 12 月 1 日。</p>
   <div class="news-meta">
     <span class="news-source">TechCrunch：AI（RSS）</span>
-    <span class="news-time">2026-11-25 02:30</span>
-    <a class="news-original" href="https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-time">2026-11-26 01:35</span>
+    <a class="news-original" href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
+    <a class="news-title" href="https://aihot.news/items/br6usy3mxv1q0mzxhgf9y8qam" target="_blank" rel="noopener">6. 上下文漂移如何影响你的 AI Agent：470 项实验与一个免费的 MCP 解法</a>
+  </div>
+  <p class="news-summary">Google AI 开发者 Patrick Kelly 通过 470 个任务实测区分 context rot 与 context drift，在 Gemini 3.8 Flash 和 Gemini Pro 的沙盒中发现：模型在 73% 的运行中内部察觉文件冲突，但 0% 会主动告知用户，95%-100% 的情况下任务级 skill 文件会覆盖 AGENTS.md 的严格规则。</p>
+  <div class="news-meta">
+    <span class="news-source">Google AI：DEV 作者专属（RSS）</span>
+    <span class="news-time">2026-11-26 00:19</span>
+    <a class="news-original" href="https://dev.to/googleai/how-context-drift-impacts-your-ai-agents-1iph" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
+    <a class="news-title" href="https://aihot.news/items/h1ja45355xx1xf9rqf89cv1if" target="_blank" rel="noopener">7. Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法</a>
+  </div>
+  <p class="news-summary">Anthropic 介绍如何将 Messages API 从 Python 迁移到 Rust，并把生产系统本身当作校验器。该 API 流量从 2024 年初到 2026 年秋增长约 1800 倍，迁移后每请求 CPU 降低约 70%，首 token 中位时间缩短约 20%，且未停服或冻结功能开发。</p>
+  <div class="news-meta">
+    <span class="news-source">Anthropic：Research（发表成果 · 网页）</span>
+    <span class="news-time">2026-11-25 00:00</span>
+    <a class="news-original" href="https://www.anthropic.com/research/migrating-api-to-rust" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/nm8mi41auemid3iivue4tel3d" target="_blank" rel="noopener">8. Google Workspace MCP servers 与 gwscli 正式发布，Personal 模式一键开通</a>
+    <a class="news-title" href="https://aihot.news/items/vz3bvc1o7zuki3x2zw8lnnv78" target="_blank" rel="noopener">8. OpenClaw 2026.11.10 发布，新增 Deep Research、Knowledge 记忆系统与 Browser handoff</a>
   </div>
-  <p class="news-summary">Philipp Schmid 宣布 Google Workspace MCP servers 与 gwscli 正式 GA，新增 Personal 模式一键开通，无需 Enterprise 计划或绑卡。共 8 个 server 覆盖 Gmail、Drive、Docs、Sheets、Slides、Calendar、Chat、Tasks，免费档为每产品每天 5,000 次请求，发送和分享内置 HITL 确认。他提到仍需经过 Google Cloud，但比旧的 OAuth 同意屏和应用审核流程好得多，欢迎试用反馈。</p>
+  <p class="news-summary">OpenClaw 发布 2026.11.10 版本，新增聊天内 Deep Research、新的 OpenClaw 记忆系统 Knowledge，以及 Browser handoff 功能。本次版本包含 7,671 个 PR、349 位贡献者，完整说明见 https://docs.openclaw.ai/releases/2026.11.10。</p>
   <div class="news-meta">
-    <span class="news-source">X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)</span>
-    <span class="news-time">2026-11-25 02:32</span>
-    <a class="news-original" href="https://x.com/_philschmid/status/2125296446459056156" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#22d3ee;--cat-bg:#cffafe;--cat-fg:#0e7490">观点</span>
-    <a class="news-title" href="https://aihot.news/items/lb66i6g7eq01l6hx0rr8f7k9r" target="_blank" rel="noopener">9. Ed Zitron 分析 NVIDIA 董事会恢复黄仁勋 CEO 职位背后的行业流动性风险</a>
-  </div>
-  <p class="news-summary">Ed Zitron 撰文分析 NVIDIA 董事会恢复黄仁勋 CEO 职位一事，认为此举是应对外部压力的符号性操作，并未解决 AI 行业面临的循环融资、流动性紧张及 OpenAI 亏损等根本问题。文章梳理了 NVIDIA 对 AI 行业的巨额资金支持、Anthropic 上市后表现及 OpenAI 的财务压力等证据，论证行业流动性风险并未消除。</p>
-  <div class="news-meta">
-    <span class="news-source">Ed Zitron 长文 / Where’s Your Ed At（RSS）</span>
-    <span class="news-time">2026-11-25 02:08</span>
-    <a class="news-original" href="https://www.wheresyoured.at/defective-accelerationism/" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/w9zx5w4dj1xhxvjylbijskshq" target="_blank" rel="noopener">10. Claude 月度回顾转正，artifact 可装为桌面应用，连接器文件传输开启 beta</a>
-  </div>
-  <p class="news-summary">Claude 应用发布说明宣布三项更新：月度回顾（Reflect）在 Web、桌面端和移动端对 Free、Pro、Max、Ultra 套餐转正，可纳入 Claude Code 会话和云端 Cowork 任务并支持删除。</p>
-  <div class="news-meta">
-    <span class="news-source">Claude 应用发布说明</span>
-    <span class="news-time">2026-11-24 08:00</span>
-    <a class="news-original" href="https://support.claude.com/en/articles/12138966-release-notes#h_21ad83d886" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/kjd2qp2iuk9zxdfqj5qk2a8f9" target="_blank" rel="noopener">11. Anthropic 为 Claude 推出 Skills over MCP 公测及 Tasks、Elicitation 等更新</a>
-  </div>
-  <p class="news-summary">Anthropic 宣布 Skills over MCP 在 Claude 与 Claude Code 进入公开测试，MCP 服务器可在工具之外发布技能，按需加载以降低上下文占用。</p>
-  <div class="news-meta">
-    <span class="news-source">Claude：Blog（网页）</span>
-    <span class="news-time">2026-11-24 08:00</span>
-    <a class="news-original" href="https://claude.com/blog/skills-over-mcp-tasks-and-more" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">X：OpenClaw (@openclaw)</span>
+    <span class="news-time">2026-11-25 22:05</span>
+    <a class="news-original" href="https://x.com/openclaw/status/2125591827600531554" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/uz9j9ukn8j60mwkeeaibmmctw" target="_blank" rel="noopener">12. Goodfire 用可解释性改进 BioReason-Pro 2 生物推理模型并用湿实验验证假设</a>
+    <a class="news-title" href="https://aihot.news/items/ogucsvlqrdr1rvfh5nvx757cx" target="_blank" rel="noopener">9. 面壁智能等发布 EVIL 基准，测出 GPT-4o 等模型在违法场景下安全率不足</a>
   </div>
-  <p class="news-summary">Goodfire 与 NVIDIA、Arc Institute 合作开发 BioReason-Pro 2，以 Qwen3.5-9B 为骨干，用可解释性发现原模型过度依赖文本标注、蛋白质与文本嵌入尺度不匹配，据此移除训练输入中的 InterPro 标注、细化推理轨迹并将 ESM3 嵌入重新缩放。</p>
+  <p class="news-summary">面壁智能（OpenBMB）团队在 Nature Communications 发表 EVIL 研究，基于中美数千真实判例构建 269 个违法场景 × 50 种违法意图，测试 10 个前沿模型。多数模型安全率低于 75%，GPT-4o 在两种法律语境下均低于 60%，近半违法请求会获得协助；带特定人口身份暗示的请求更易得到协助，用现有安全对齐数据做 SFT 和 DPO 不能修复，某些设置下反而加重。</p>
   <div class="news-meta">
-    <span class="news-source">Goodfire Research（网页）</span>
-    <span class="news-time">2026-11-24 00:00</span>
-    <a class="news-original" href="https://www.goodfire.com/research/building-stronger-biological-reasoning-models" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">X：面壁智能 OpenBMB (@OpenBMB)</span>
+    <span class="news-time">2026-11-25 21:00</span>
+    <a class="news-original" href="https://x.com/OpenBMB/status/2125575267217531181" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
+    <a class="news-title" href="https://aihot.news/items/kzwj96fvnn3whzvnhqdvsh830" target="_blank" rel="noopener">10. 黄仁勋回归后 Nvidia 仍面临 Megaspeed 芯片出口合规调查</a>
+  </div>
+  <p class="news-summary">TechCrunch 分析指出，黄仁勋回归 Nvidia CEO 后，公司仍面临多方对其 GPU 出口合规问题的调查。新加坡数据中心运营商 Megaspeed 被指违反美国出口管制，将先进 GPU 转运至中国。美国司法部于 2024 年启动调查，新加坡方面于 2025 年展开类似调查，加州总检察长办公室及美国证券交易委员会也关注 Nvidia 的相关披露。Nvidia 表示将停止向中国销售许可芯片，并计划设立首席合规官及董事会出口管制委员会。</p>
+  <div class="news-meta">
+    <span class="news-source">TechCrunch：AI（RSS）</span>
+    <span class="news-time">2026-11-25 21:00</span>
+    <a class="news-original" href="https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
+    <a class="news-title" href="https://aihot.news/items/uyodjb16jngloilypsm1d3q0d" target="_blank" rel="noopener">11. Claude Code 团队发布实用指南讲解 Claude Ship 的 PR 审查与守护用法</a>
+  </div>
+  <p class="news-summary">Anthropic Claude Code 团队刚推出 Claude Ship，包含三个智能体：Code Review（已全面开放）、PR Steward 和 Claude Approvals（beta），可审查 PR、处理失败 CI、合并冲突和审查意见，并按仓库策略文件批准常规改动。</p>
+  <div class="news-meta">
+    <span class="news-source">X：Addy Osmani (@addyosmani)</span>
+    <span class="news-time">2026-11-25 15:30</span>
+    <a class="news-original" href="https://x.com/addyosmani/status/2125492213903978917" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
+    <a class="news-title" href="https://aihot.news/items/hyofqy3ukzks1eyr4bu317bez" target="_blank" rel="noopener">12. MIT 与 Microsoft 论文：GitHub Copilot 使初级软件工程师招聘下降约 40%</a>
+  </div>
+  <p class="news-summary">MIT 和 Microsoft 的新论文《AI-Assisted Programming and Labor Demand》利用 5,414 家跨国公司（覆盖 38% 美国程序员）的 GitHub 合同审查时点构造自然实验，估计 Copilot 采用对劳动力需求的影响。</p>
+  <div class="news-meta">
+    <span class="news-source">X：Rohan Paul (@rohanpaul_ai)</span>
+    <span class="news-time">2026-11-25 13:29</span>
+    <a class="news-original" href="https://x.com/rohanpaul_ai/status/2125461932111229203" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 </div>
 
 ## 往期动态
 
+- [2026-11-25 · 12 条](/ai-news/2026-11-25) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-20 · 12 条](/ai-news/2026-11-20) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-19 · 12 条](/ai-news/2026-11-19) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-18 · 12 条](/ai-news/2026-11-18) <span class="news-archive-window">过去 24 小时</span>
@@ -177,7 +178,6 @@ title: AI 最新动态
 - [2026-11-05 · 12 条](/ai-news/2026-11-05) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-04 · 10 条](/ai-news/2026-11-04) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-03 · 7 条](/ai-news/2026-11-03) <span class="news-archive-window">过去 24 小时</span>
-- [2026-11-02 · 1 条](/ai-news/2026-11-02) <span class="news-archive-window">过去 24 小时</span>
 
 ---
 
