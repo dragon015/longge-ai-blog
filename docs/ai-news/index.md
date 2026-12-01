@@ -10,160 +10,161 @@ title: AI 最新动态
 
 <div class="news-banner">
   <p class="news-banner-lead">AI 圈每天发生什么，这里用<strong>人话</strong>告诉你——每天早 9 点由飞轮脚本自动抓取 <a href="https://aihot.news" target="_blank" rel="noopener">AI HOT</a> 精选更新，已接入「层级为干、链接为脉、地图为门」的知识库查找体系。</p>
-  <p class="news-banner-meta">今日更新：2026-11-30 · 共 12 条 · 口径：过去 7 天</p>
+  <p class="news-banner-meta">今日更新：2026-12-01 · 共 12 条 · 口径：过去 24 小时</p>
 </div>
 
-## 今天（2026-11-30）<span class="news-count">12 条 · 过去 7 天</span>
+## 今天（2026-12-01）<span class="news-count">12 条 · 过去 24 小时</span>
 
 <div class="news-list">
 <div class="news-card">
   <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s" target="_blank" rel="noopener">1. MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件</a>
+    <span class="news-cat" style="--cat:#22d3ee;--cat-bg:#cffafe;--cat-fg:#0e7490">观点</span>
+    <a class="news-title" href="https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2" target="_blank" rel="noopener">1. 继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限</a>
   </div>
-  <p class="news-summary">MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。</p>
+  <p class="news-summary">在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。</p>
   <div class="news-meta">
-    <span class="news-source">公众号：MiniMax（稀宇科技）</span>
-    <span class="news-time">2026-11-28 20:52</span>
-    <a class="news-original" href="https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
-    <a class="news-title" href="https://aihot.news/items/tiqf353lek6sib8ktn8uvc6nc" target="_blank" rel="noopener">2. Antigravity 实用技巧：在 GEMINI.md 加一句话让模型边干活边汇报</a>
-  </div>
-  <p class="news-summary">卡兹克分享一个 Antigravity 使用技巧，针对模型长时间闷头干活不输出信息的问题，只需在 GEMINI.md 中加一句话，要求动手前说要做什么、有发现、换方向、卡住或连干四五步时再说一句，即可获得类似 Claude 或 Codex 那种实时汇报进度的交互体验。</p>
-  <div class="news-meta">
-    <span class="news-source">X：卡兹克 (@Khazix0918)</span>
-    <span class="news-time">2026-11-27 20:38</span>
-    <a class="news-original" href="https://x.com/Khazix0918/status/2126294658431201385" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
-    <a class="news-title" href="https://aihot.news/items/v5fxjqr2vapkk9vn1j9a8ke96" target="_blank" rel="noopener">3. Dragos 调查称 MiniMax 在用户请求不存储的情况下仍打开提示词中的私有链接</a>
-  </div>
-  <p class="news-summary">据美国安全公司 Dragos，MiniMax 收集并打开了用户提示词中的私有链接，即便用户要求不存储数据。</p>
-  <div class="news-meta">
-    <span class="news-source">X：Rohan Paul (@rohanpaul_ai)</span>
-    <span class="news-time">2026-11-27 15:21</span>
-    <a class="news-original" href="https://x.com/rohanpaul_ai/status/2126214860421914884" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
-    <a class="news-title" href="https://aihot.news/items/l9md8ugx8e2zlm5g1tuqthmaw" target="_blank" rel="noopener">4. OpenBMB 点评 InternLM 基于 MiniCPM-o 4.5 打造的 Sage-Interaction</a>
-  </div>
-  <p class="news-summary">OpenBMB 转发并点评上海人工智能实验室 InternLM 团队发布的开源全双工语音视频模型 Sage-Interaction，该模型基于 MiniCPM-o 4.5 构建。OpenBMB 称赞其边说边听、在不打断对话的情况下把复杂任务交给后端模型，是迈向更自然 AI 交互的一步，并向 InternLM 团队致意。</p>
-  <div class="news-meta">
-    <span class="news-source">X：面壁智能 OpenBMB (@OpenBMB)</span>
-    <span class="news-time">2026-11-27 21:32</span>
-    <a class="news-original" href="https://x.com/OpenBMB/status/2126308118741323853" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
-    <a class="news-title" href="https://aihot.news/items/cdkswjz368inpelrz3f52rekx" target="_blank" rel="noopener">5. 实测支付宝 SkillPay：手把手教你怎么把 Skill 挂上去卖钱</a>
-  </div>
-  <p class="news-summary">作者完整实测支付宝 SkillPay 平台的 Skill 变现流程，该平台7月上线，支持买断和订阅两种售卖模式。买断制将 Skill 完整内容交付本地，订阅制把 Skill 保留在云端沙盒中、Agent 看不到明文；买断定价 0.01-50 元，订阅按周月季度收费上限 50 元，免费试用最低 5 次。</p>
-  <div class="news-meta">
-    <span class="news-source">公众号：数字生命卡兹克</span>
-    <span class="news-time">2026-11-27 07:56</span>
-    <a class="news-original" href="https://mp.weixin.qq.com/s/x7Yt237NPL-sLvkUJlwESw" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">IT之家·人工智能</span>
+    <span class="news-time">2026-12-01 06:45</span>
+    <a class="news-original" href="https://www.ithome.com/1/034/759.htm" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#22d3ee;--cat-bg:#cffafe;--cat-fg:#0e7490">观点</span>
-    <a class="news-title" href="https://aihot.news/items/jcdfpftbam647yhc210dbace9" target="_blank" rel="noopener">6. Philipp Schmid 撰文解释为何在 Skills 与 CLI 兴起后仍更看好 MCP</a>
+    <a class="news-title" href="https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp" target="_blank" rel="noopener">2. Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程</a>
   </div>
-  <p class="news-summary">Philipp Schmid 撰文解释为何在 Skills 和 CLI 流行后依然看好 MCP：Linear 和 Notion 的 agent 每周创建约 240 万条 issue 和页面，Atlassian 每天 MCP 工具调用超 500 万次，其中 44% 用户来自软件团队之外，Notion 报告 60 倍 MCP 流量增长。</p>
+  <p class="news-summary">Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。</p>
   <div class="news-meta">
-    <span class="news-source">X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)</span>
-    <span class="news-time">2026-11-26 21:30</span>
-    <a class="news-original" href="https://x.com/_philschmid/status/2125945282072297794" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">Google Blog：AI（RSS）</span>
+    <span class="news-time">2026-12-01 01:00</span>
+    <a class="news-original" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
-    <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
-    <a class="news-title" href="https://aihot.news/items/hdvt6wswzycj78wnr7r43xn6o" target="_blank" rel="noopener">7. 蚂蚁 inclusionAI 开源 Ming-Image-0.2-Design 图像生成模型</a>
+    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
+    <a class="news-title" href="https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu" target="_blank" rel="noopener">3. Claude projects 在 Team 和 Enterprise 套餐开启 beta</a>
   </div>
-  <p class="news-summary">蚂蚁 inclusionAI 在 Hugging Face 发布并开源 Ming-Image-0.2-Design，改进复杂构图、光照和文字渲染，可用于电商主图、UI 设计稿和空间效果图。</p>
+  <p class="news-summary">Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。每个项目有一个 coordinator 主对话，Claude 会把请求拆分到独立线程并行运行，云端线程可借助项目记忆在合上电脑后继续工作；旧项目更名为 classic projects 仍可使用，升级为可选且仅创建者能操作。</p>
   <div class="news-meta">
-    <span class="news-source">蚂蚁 inclusionAI：HuggingFace 新模型</span>
-    <span class="news-time">2026-11-25 12:02</span>
-    <a class="news-original" href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">Claude：Blog（网页）</span>
+    <span class="news-time">2026-11-30 08:00</span>
+    <a class="news-original" href="https://claude.com/blog/claude-projects-beta-on-team-and-enterprise" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
+    <a class="news-title" href="https://aihot.news/items/onefohprc1sh702nivqdhtywq" target="_blank" rel="noopener">4. METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善</a>
+  </div>
+  <p class="news-summary">METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。</p>
+  <div class="news-meta">
+    <span class="news-source">METR：Notes（网页）</span>
+    <span class="news-time">2026-11-30 00:00</span>
+    <a class="news-original" href="https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
-    <a class="news-title" href="https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30" target="_blank" rel="noopener">8. FT 报道 Nvidia 暂停向东南亚四国发运服务器</a>
+    <a class="news-title" href="https://aihot.news/items/m8c24apq027wraj5ahmyt15v7" target="_blank" rel="noopener">5. Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志</a>
   </div>
-  <p class="news-summary">据 FT 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴停止向马来西亚、新加坡、泰国和印尼发运服务器，原因是美国要求这些国家及巴西的先进 AI 芯片需申请许可。此前中国 AI 实验室通过当地云厂商租用 Nvidia 算力绕开直接出口禁令，云厂商现有 90 天证明无受限用户但缺乏申请指引；Nvidia 2025 年经新加坡部门入账 $104B，同比增长 72%。</p>
+  <p class="news-summary">Cursor 官方宣布将两个品牌统一为 Grok Build 名称，并保留 Cursor 标志。Cursor 桌面应用现更名为 Grok Build，终端中由 Grok Build TUI 运行 Cursor 的 agent harness；IDE、云端 agents 和第三方模型均照常工作。</p>
   <div class="news-meta">
-    <span class="news-source">X：Rohan Paul (@rohanpaul_ai)</span>
-    <span class="news-time">2026-11-26 15:00</span>
-    <a class="news-original" href="https://x.com/rohanpaul_ai/status/2125847124600656142" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">X：Cursor (@build)</span>
+    <span class="news-time">2026-12-01 02:30</span>
+    <a class="news-original" href="https://x.com/build/status/2127470306210312323" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/gv1y811sp5p9kl7p3ci7xjt5n" target="_blank" rel="noopener">9. Calif 披露 Tor Browser 15.0.22 UAF 漏洞链可致真实 IP 泄露</a>
+    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
+    <a class="news-title" href="https://aihot.news/items/a2cu897elot1wbp3w267u0hgz" target="_blank" rel="noopener">6. GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档</a>
   </div>
-  <p class="news-summary">Calif 在 OpenAI Patch the Planet 项目下发布研究，展示恶意网站可通过 UAF 漏洞链绕过 Tor Browser 15.0.22 默认防御，泄露用户真实 IP。</p>
+  <p class="news-summary">GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。</p>
   <div class="news-meta">
-    <span class="news-source">Calif：Research（AI 漏洞研究）</span>
-    <span class="news-time">2026-11-26 08:00</span>
-    <a class="news-original" href="https://calif.io/research/tortilla-with-onion" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/g5yjacklnlbp3v51hkzciksjy" target="_blank" rel="noopener">10. OEMpocalypse Part 2：利用 Knox DualDAR 漏洞链 root Galaxy S23 与 S26 旗舰机</a>
-  </div>
-  <p class="news-summary">Calif Research 发布 OEMpocalypse 系列第二篇，通过 Knox DualDAR 的 confused-deputy 漏洞与内核驱动页 UAF 组成两阶段利用链，从零权限应用在 Galaxy S23、S26 EU、S26 US 和 S26 Ultra 四款机型上高可靠获取 root。</p>
-  <div class="news-meta">
-    <span class="news-source">Calif：Research（AI 漏洞研究）</span>
-    <span class="news-time">2026-11-26 08:00</span>
-    <a class="news-original" href="https://calif.io/research/oempocalypse-part-2" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">GitHub Blog</span>
+    <span class="news-time">2026-12-01 01:30</span>
+    <a class="news-original" href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
-    <a class="news-title" href="https://aihot.news/items/gc4qp85ij5qzhu53qzkg8quqj" target="_blank" rel="noopener">11. Karpathy 用 Claude Code 和 Opus 5.5 把美国真实数据做成文明风格游戏地图</a>
+    <a class="news-title" href="https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei" target="_blank" rel="noopener">7. Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法</a>
   </div>
-  <p class="news-summary">Karpathy 分享用 Claude Code 桌面版加 Opus 5.5（开启 ultracode）构建的美国文明风格游戏地图，7 小时生成 45K 行代码，整合 Census、BEA、BLS、EIA、NOAA 等 31 个真实数据源，统一到 25 km 六边形网格。GDP 映射为金产量、城市按真实产业分化，含 19 个视图、524 个都市的 City View 和覆盖 3,100+ 县的 Explorer，已部署在 https://karpathy.ai/usaciv/。作者 Ado 转发并感叹。</p>
+  <p class="news-summary">Philipp Schmid 长文解析 agent swarm 与传统 sub-agent 的区别：多个智能体并行围绕一个目标协作，而非单个编排器分发固定子任务。</p>
   <div class="news-meta">
-    <span class="news-source">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
-    <span class="news-time">2026-11-27 00:44</span>
-    <a class="news-original" href="https://x.com/adocomplete/status/2125994186252161315" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)</span>
+    <span class="news-time">2026-12-01 00:17</span>
+    <a class="news-original" href="https://x.com/_philschmid/status/2127436989637251123" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
+    <a class="news-title" href="https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd" target="_blank" rel="noopener">8. Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸</a>
+  </div>
+  <p class="news-summary">Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。</p>
+  <div class="news-meta">
+    <span class="news-source">Ai2 / Allen Institute for AI（RSS）</span>
+    <span class="news-time">2026-11-30 16:00</span>
+    <a class="news-original" href="https://allenai.org/blog/olmicro" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
+    <a class="news-title" href="https://aihot.news/items/udpvvb1vrmslfa84tgx93t2ku" target="_blank" rel="noopener">9. Apple 与多家新闻机构合作扩展 Siri AI 回答中的新闻内容</a>
+  </div>
+  <p class="news-summary">Apple 宣布与 Associated Press、BBC、CNN、The Guardian、The Washington Post 等多家新闻机构建立商业合作，将选定出版机构的历史与实时报道整合进 Siri AI 的通用知识回答中。回答会附带所引用来源的链接，用户可点入出版方平台深入了解；随着 Siri AI 向全球用户推出，Apple 还将与更多全球和地区出版机构合作提供本地化新闻内容。</p>
+  <div class="news-meta">
+    <span class="news-source">Apple：Newsroom（RSS）</span>
+    <span class="news-time">2026-11-30 00:00</span>
+    <a class="news-original" href="https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
+    <a class="news-title" href="https://aihot.news/items/t3z2660xynyi9i8muqb28juns" target="_blank" rel="noopener">10. Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）</a>
+  </div>
+  <p class="news-summary">Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。</p>
+  <div class="news-meta">
+    <span class="news-source">Mistral AI：News（网页）</span>
+    <span class="news-time">2026-11-30 20:00</span>
+    <a class="news-original" href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#22d3ee;--cat-bg:#cffafe;--cat-fg:#0e7490">观点</span>
+    <a class="news-title" href="https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i" target="_blank" rel="noopener">11. Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动</a>
+  </div>
+  <p class="news-summary">Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。</p>
+  <div class="news-meta">
+    <span class="news-source">Dario Amodei：Blog（网页）</span>
+    <span class="news-time">2026-11-30 08:00</span>
+    <a class="news-original" href="https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
-    <a class="news-title" href="https://aihot.news/items/mruv0rx3oxnkjy9ll805qaidc" target="_blank" rel="noopener">12. 卡兹克把《人生意义设计课》做成AI Prompt，帮你设计人生的意义</a>
+    <a class="news-title" href="https://aihot.news/items/ux2sidx0opsjrf2ww3hzr4xsj" target="_blank" rel="noopener">12. Recraft 插件接入 ChatGPT 实测：SVG 文件、样式与编辑用法指南</a>
   </div>
-  <p class="news-summary">公众号作者卡兹克将斯坦福《人生意义设计课》新书的核心方法改编成一个多轮对话Prompt，通过四个阶段6到9个问题，最终生成一份5000到7000字的《个人意义设计手册》。他用GPT-6.2完整实测并展示了手册内容，包括意义地图、思维误区重构、罗盘价值观和可执行的意义时刻设计，全程约20到30分钟。</p>
+  <p class="news-summary">Recraft 发布在 ChatGPT 中使用 Recraft 插件的教程，作者于 2026 年 11 月 30 日在免费 ChatGPT 账号上完成安装并运行六条请求。</p>
   <div class="news-meta">
-    <span class="news-source">公众号：数字生命卡兹克</span>
-    <span class="news-time">2026-11-26 07:56</span>
-    <a class="news-original" href="https://mp.weixin.qq.com/s/d-MoIMsMdxtR9qw3dn-8sg" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">Recraft 自有模型与设计产品</span>
+    <span class="news-time">2026-11-30 08:00</span>
+    <a class="news-original" href="https://www.recraft.ai/blog/how-to-use-recraft-in-chatgpt" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 </div>
 
 ## 往期动态
 
+- [2026-11-30 · 12 条](/ai-news/2026-11-30) <span class="news-archive-window">过去 7 天</span>
 - [2026-11-26 · 12 条](/ai-news/2026-11-26) <span class="news-archive-window">过去 7 天</span>
 - [2026-11-25 · 12 条](/ai-news/2026-11-25) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-20 · 12 条](/ai-news/2026-11-20) <span class="news-archive-window">过去 24 小时</span>
@@ -177,7 +178,6 @@ title: AI 最新动态
 - [2026-11-09 · 2 条](/ai-news/2026-11-09) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-08 · 2 条](/ai-news/2026-11-08) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-05 · 12 条](/ai-news/2026-11-05) <span class="news-archive-window">过去 24 小时</span>
-- [2026-11-04 · 10 条](/ai-news/2026-11-04) <span class="news-archive-window">过去 24 小时</span>
 
 ---
 
