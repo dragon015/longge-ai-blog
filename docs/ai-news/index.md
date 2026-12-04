@@ -10,160 +10,161 @@ title: AI 最新动态
 
 <div class="news-banner">
   <p class="news-banner-lead">AI 圈每天发生什么，这里用<strong>人话</strong>告诉你——每天早 9 点由飞轮脚本自动抓取 <a href="https://aihot.news" target="_blank" rel="noopener">AI HOT</a> 精选更新，已接入「层级为干、链接为脉、地图为门」的知识库查找体系。</p>
-  <p class="news-banner-meta">今日更新：2026-12-03 · 共 12 条 · 口径：过去 24 小时</p>
+  <p class="news-banner-meta">今日更新：2026-12-04 · 共 12 条 · 口径：过去 24 小时</p>
 </div>
 
-## 今天（2026-12-03）<span class="news-count">12 条 · 过去 24 小时</span>
+## 今天（2026-12-04）<span class="news-count">12 条 · 过去 24 小时</span>
 
 <div class="news-list">
 <div class="news-card">
   <div class="news-card-head">
-    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj" target="_blank" rel="noopener">1. SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理</a>
-  </div>
-  <p class="news-summary">SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。</p>
-  <div class="news-meta">
-    <span class="news-source">LMSYS Blog</span>
-    <span class="news-time">2026-12-02 00:00</span>
-    <a class="news-original" href="https://www.lmsys.org/blog/2026-12-02-paged-experts" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
     <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/qic7e801g4tes4ut069vhgixi" target="_blank" rel="noopener">2. CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险</a>
+    <a class="news-title" href="https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc" target="_blank" rel="noopener">1. OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省</a>
   </div>
-  <p class="news-summary">CMU 团队开发 Safety Nudges 浏览器扩展，由另一个模型供应商的 LLM 审查 ChatGPT 和 Claude 对话，按 14 类问题（如过度自信、幻觉、谄媚、拟人化语言）给出可解释的安全提示。</p>
+  <p class="news-summary">OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。</p>
   <div class="news-meta">
-    <span class="news-source">CMU：Machine Learning Blog</span>
-    <span class="news-time">2026-12-03 03:12</span>
-    <a class="news-original" href="https://blog.ml.cmu.edu/2026/12/02/safety-nudges-supporting-user-judgment-in-the-age-of-ai-chatbots/" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/rwk3pz40azp5tgk42sevckodh" target="_blank" rel="noopener">3. Gemini 任务代办功能免费扩展至 184 个国家和地区</a>
-  </div>
-  <p class="news-summary">Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。</p>
-  <div class="news-meta">
-    <span class="news-source">X：Josh Woodward (@joshwoodward, Google Labs VP)</span>
-    <span class="news-time">2026-12-03 04:49</span>
-    <a class="news-original" href="https://x.com/joshwoodward/status/2128229982975689048" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
-    <a class="news-title" href="https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613" target="_blank" rel="noopener">4. Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击</a>
-  </div>
-  <p class="news-summary">Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker</p>
-  <div class="news-meta">
-    <span class="news-source">X：Perplexity (@perplexity_ai)</span>
-    <span class="news-time">2026-12-03 03:18</span>
-    <a class="news-original" href="https://x.com/perplexity_ai/status/2128207233553186972" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj" target="_blank" rel="noopener">5. Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感</a>
-  </div>
-  <p class="news-summary">Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。</p>
-  <div class="news-meta">
-    <span class="news-source">Anthropic：Research（发表成果 · 网页）</span>
-    <span class="news-time">2026-12-02 00:00</span>
-    <a class="news-original" href="https://www.anthropic.com/research/wellbeing-ai-use" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq" target="_blank" rel="noopener">6. Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为</a>
-  </div>
-  <p class="news-summary">Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。</p>
-  <div class="news-meta">
-    <span class="news-source">X：Rohan Paul (@rohanpaul_ai)</span>
-    <span class="news-time">2026-12-03 01:57</span>
-    <a class="news-original" href="https://x.com/rohanpaul_ai/status/2128186713512267863" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv" target="_blank" rel="noopener">7. Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端</a>
-  </div>
-  <p class="news-summary">Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。</p>
-  <div class="news-meta">
-    <span class="news-source">X：Google AI (@GoogleAI)</span>
-    <span class="news-time">2026-12-03 01:16</span>
-    <a class="news-original" href="https://x.com/GoogleAI/status/2128176366466093527" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">OpenRouter：Announcements（RSS）</span>
+    <span class="news-time">2026-12-04 08:00</span>
+    <a class="news-original" href="https://openrouter.ai/blog/insights/ai-coding-agents/" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
-    <a class="news-title" href="https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183" target="_blank" rel="noopener">8. Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令</a>
+    <a class="news-title" href="https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8" target="_blank" rel="noopener">2. OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史</a>
   </div>
-  <p class="news-summary">Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮'让我看看 diff'的等待。</p>
+  <p class="news-summary">OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。</p>
   <div class="news-meta">
-    <span class="news-source">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
-    <span class="news-time">2026-12-03 00:17</span>
-    <a class="news-original" href="https://x.com/adocomplete/status/2128161673454489903" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr" target="_blank" rel="noopener">9. Mistral 发布生成内容标记与检测工具</a>
-  </div>
-  <p class="news-summary">Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。</p>
-  <div class="news-meta">
-    <span class="news-source">Mistral AI：News（网页）</span>
-    <span class="news-time">2026-12-02 18:43</span>
-    <a class="news-original" href="https://mistral.ai/news/content-authenticity/" target="_blank" rel="noopener">原文 ↗</a>
-  </div>
-</div>
-<div class="news-card">
-  <div class="news-card-head">
-    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
-    <a class="news-title" href="https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx" target="_blank" rel="noopener">10. 英国 AISI 报告：AI 系统的推理正变得越发难以监控</a>
-  </div>
-  <p class="news-summary">英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。</p>
-  <div class="news-meta">
-    <span class="news-source">英国 AI Security Institute：Blog（网页）</span>
-    <span class="news-time">2026-12-02 07:00</span>
-    <a class="news-original" href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">OpenRouter：Announcements（RSS）</span>
+    <span class="news-time">2026-12-04 08:00</span>
+    <a class="news-original" href="https://openrouter.ai/blog/tutorials/agent-memory/" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
-    <a class="news-title" href="https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap" target="_blank" rel="noopener">11. Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力</a>
+    <a class="news-title" href="https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1" target="_blank" rel="noopener">3. 实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现</a>
   </div>
-  <p class="news-summary">Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。</p>
+  <p class="news-summary">作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。</p>
   <div class="news-meta">
-    <span class="news-source">Ai2 / Allen Institute for AI（RSS）</span>
-    <span class="news-time">2026-12-02 16:00</span>
-    <a class="news-original" href="https://allenai.org/blog/molmoweb2" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">公众号：数字生命卡兹克</span>
+    <span class="news-time">2026-12-04 07:54</span>
+    <a class="news-original" href="https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
+    <a class="news-title" href="https://aihot.news/items/rqewu49razhy8anz26keaq4s8" target="_blank" rel="noopener">4. Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码</a>
+  </div>
+  <p class="news-summary">Factory 发布开源技能 migrate-post-quantum，指导 AI Agent 盘点系统中使用 RSA、椭圆曲线密码和 Diffie-Hellman 的位置，按紧迫度排序并提交修复 pull request，兼容 Factory Droid 及任何支持 Agent Skills 格式的智能体。</p>
+  <div class="news-meta">
+    <span class="news-source">Factory 研究 / 产品（RSS）</span>
+    <span class="news-time">2026-12-03 08:00</span>
+    <a class="news-original" href="https://factory.com/news/migrate-post-quantum" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#f472b6;--cat-bg:#fce7f3;--cat-fg:#be185d">技巧</span>
+    <a class="news-title" href="https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5" target="_blank" rel="noopener">5. Grok Bot 工程负责人分享仓库智能体文本审计提示词</a>
+  </div>
+  <p class="news-summary">Lauren Tan 分享一个可复用提示词，用于审计仓库中面向智能体的非结构化文本（AGENTS.md、skills、cursor rules 等），将其尽可能替换为可执行代码、类型、lint 和测试。</p>
+  <div class="news-meta">
+    <span class="news-source">X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)</span>
+    <span class="news-time">2026-12-04 05:01</span>
+    <a class="news-original" href="https://x.com/poteto/status/2128595523787431957" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
+    <a class="news-title" href="https://aihot.news/items/l1hqmz7nuxxq8l3uj5v269hbx" target="_blank" rel="noopener">6. Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟</a>
+  </div>
+  <p class="news-summary">Apple 机器学习研究团队发布 FastFrames，一系列自回归视频扩散模型，在不牺牲质量的前提下实现交互级延迟。研究发现 VAE 解码和 KV cache 更新等常被视为固定实现的环节占端到端推理延迟一半以上，作者用轻量替代方案替换它们。</p>
+  <div class="news-meta">
+    <span class="news-source">Apple Machine Learning Research（RSS）</span>
+    <span class="news-time">2026-12-03 08:00</span>
+    <a class="news-original" href="https://machinelearning.apple.com/research/fastframes-video-generation" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 <div class="news-card">
   <div class="news-card-head">
     <span class="news-cat" style="--cat:#34d399;--cat-bg:#d1fae5;--cat-fg:#047857">产品</span>
-    <a class="news-title" href="https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g" target="_blank" rel="noopener">12. OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力</a>
+    <a class="news-title" href="https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm" target="_blank" rel="noopener">7. Linear 推出 Documents 文档功能</a>
   </div>
-  <p class="news-summary">OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。</p>
+  <p class="news-summary">Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。</p>
   <div class="news-meta">
-    <span class="news-source">OpenAI 官网动态</span>
-    <span class="news-time">2026-12-02 08:00</span>
-    <a class="news-original" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank" rel="noopener">原文 ↗</a>
+    <span class="news-source">Linear：Now（RSS）</span>
+    <span class="news-time">2026-12-04 00:50</span>
+    <a class="news-original" href="https://linear.app/now/documents" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
+    <a class="news-title" href="https://aihot.news/items/k484dos1zae0nszd44tmmxtjy" target="_blank" rel="noopener">8. Meta 用 AI 改进 AEGIS-128L 密码安全边际分析</a>
+  </div>
+  <p class="news-summary">Meta 发布 AI 辅助密码分析结果，在 AEGIS-128L 弱化版本上两项指标超越已发表最佳成果：可观测 keystream 区分器从 2 轮推进到 4 轮，数据需求从 2¹²⁸ 降至 2¹⁶（65,536 次加密）；内部状态六轮结果用减少 2⁹⁶ 倍的数据复现。</p>
+  <div class="news-meta">
+    <span class="news-source">Meta Engineering Blog（RSS）</span>
+    <span class="news-time">2026-12-03 02:00</span>
+    <a class="news-original" href="https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#fbbf24;--cat-bg:#fef3c7;--cat-fg:#b45309">论文</span>
+    <a class="news-title" href="https://aihot.news/items/iz0m4664piqiidm3oegom9cct" target="_blank" rel="noopener">9. Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾</a>
+  </div>
+  <p class="news-summary">Anthropic 发布 2026 中期选举期间 Claude 使用情况的回顾。选举周约 5.9% 的美国 Claude.ai 对话涉及政治，选举日升至约 9.6%；约 70% 选举对话在寻求信息，低知名度竞选中请求帮助权衡选项的比例明显更高，如司法类达约 73%。选举完整性违规仅约 0.002%，公司封禁数百个违规账户，滥用多为假地方新闻站、广告变现假新闻、虚假社媒账号和未披露付费推广四类。</p>
+  <div class="news-meta">
+    <span class="news-source">Anthropic：Research（发表成果 · 网页）</span>
+    <span class="news-time">2026-12-03 00:00</span>
+    <a class="news-original" href="https://www.anthropic.com/research/2026-midterms" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#38bdf8;--cat-bg:#e0f2fe;--cat-fg:#0369a1">行业</span>
+    <a class="news-title" href="https://aihot.news/items/xvlhbknjgzhvl3zpfxr3qsa0t" target="_blank" rel="noopener">10. Cognition 完成 30 亿美元融资，估值达 780 亿美元</a>
+  </div>
+  <p class="news-summary">Cognition 宣布以 780 亿美元估值融资超 30 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。</p>
+  <div class="news-meta">
+    <span class="news-source">Cognition 模型 / Devin 博客（网页）</span>
+    <span class="news-time">2026-12-03 00:00</span>
+    <a class="news-original" href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
+    <a class="news-title" href="https://aihot.news/items/sa7x3ajy0luf53t3idq928zru" target="_blank" rel="noopener">11. MiniMax M4 上线 OpenRouter 并支持视频输入</a>
+  </div>
+  <p class="news-summary">MiniMax 官方宣布 MiniMax M4 已上线 OpenRouter，并支持视频输入。作者补充说明视觉编码器每次对最多八帧采样帧做 cross-frame attention。引用的 OpenRouter 内容称该模型为旗舰开源权重多模态推理模型，总参数 2.74T、激活 66B，支持文本、图像和视频输入，上下文 1M，面向复杂软件工程、长程任务、computer use 和专业知识工作等智能体场景。</p>
+  <div class="news-meta">
+    <span class="news-source">X：MiniMax (@MiniMax_AI)</span>
+    <span class="news-time">2026-12-04 04:29</span>
+    <a class="news-original" href="https://x.com/MiniMax_AI/status/2128587377556013236" target="_blank" rel="noopener">原文 ↗</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="news-card-head">
+    <span class="news-cat" style="--cat:#a78bfa;--cat-bg:#ede9fe;--cat-fg:#6d28d9">模型</span>
+    <a class="news-title" href="https://aihot.news/items/tjd9bbn0m2du6kv0uu4lx4hcs" target="_blank" rel="noopener">12. Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型</a>
+  </div>
+  <p class="news-summary">Black Forest Labs 发布 FLUX 3.1 Image，1 MP 生成仅需 3 秒、16 MP 不到 15 秒，第三方 Elo 排名较 FLUX 3 Image 上升 14 位并超过 Nano Banana 2.1。</p>
+  <div class="news-meta">
+    <span class="news-source">Black Forest Labs：Blog（网页）</span>
+    <span class="news-time">2026-12-03 08:00</span>
+    <a class="news-original" href="https://bfl.ai/blog/flux-3-1" target="_blank" rel="noopener">原文 ↗</a>
   </div>
 </div>
 </div>
 
 ## 往期动态
 
+- [2026-12-03 · 12 条](/ai-news/2026-12-03) <span class="news-archive-window">过去 24 小时</span>
 - [2026-12-02 · 12 条](/ai-news/2026-12-02) <span class="news-archive-window">过去 24 小时</span>
 - [2026-12-01 · 12 条](/ai-news/2026-12-01) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-30 · 12 条](/ai-news/2026-11-30) <span class="news-archive-window">过去 7 天</span>
@@ -177,7 +178,6 @@ title: AI 最新动态
 - [2026-11-12 · 12 条](/ai-news/2026-11-12) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-11 · 12 条](/ai-news/2026-11-11) <span class="news-archive-window">过去 24 小时</span>
 - [2026-11-10 · 12 条](/ai-news/2026-11-10) <span class="news-archive-window">过去 24 小时</span>
-- [2026-11-09 · 2 条](/ai-news/2026-11-09) <span class="news-archive-window">过去 24 小时</span>
 
 ---
 
